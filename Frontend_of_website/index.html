@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>History For Everyone — Explore Human History, Connected &amp; Grounded</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Pure-CSS State Controllers for Hifi AI (Zero JS Required; Ready for Future JS Integration) -->
+  <input type="checkbox" id="hifi-drawer-toggle" class="state-toggle" aria-hidden="true" />
+  <input type="checkbox" id="hifi-fullscreen-toggle" class="state-toggle" aria-hidden="true" />
+
+  <!-- Top Navigation Bar -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="#discover" class="brand">
+        <div class="brand-emblem" aria-hidden="true">
+          <span>H</span>
+        </div>
+        <div class="brand-text">
+          <span class="brand-title">History For Everyone</span>
+          <span class="brand-tagline">Connected Knowledge Platform</span>
+        </div>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary Exploration Sections">
+        <a href="#discover" class="nav-item active">Discover</a>
+        <a href="#timeline" class="nav-item">Timeline</a>
+        <a href="#connections" class="nav-item">Connections</a>
+        <a href="#sources" class="nav-item">Sources</a>
+      </nav>
+
+      <div class="topbar-actions">
+        <div class="corpus-indicator" title="Active Curated Knowledge Base">
+          <span class="live-dot"></span>
+          <span>Ottoman Classical Age · 1453–1566</span>
+        </div>
+
+        <!-- Trigger Button for Hifi AI Floating Side Panel -->
+        <label for="hifi-drawer-toggle" class="btn-hifi-trigger" role="button" tabindex="0">
+          <span class="hifi-spark" aria-hidden="true">✦</span>
+          <span>Ask Hifi AI</span>
+        </label>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content-First Exploration Canvas -->
+  <main class="platform-container">
+
+    <!-- =========================================================
+         SECTION 1: DISCOVER (Search, Categories, Spotlight, Cards)
+         ========================================================= -->
+    <section id="discover" class="section-block discover-section">
+      <div class="hero-header">
+        <span class="eyebrow-pill">✦ Curated · Chronological · Source-Verified</span>
+        <h1 class="hero-heading">Explore the events, empires, and ideas that shaped our world.</h1>
+        <p class="hero-subtext">
+          Navigate interconnected historical stories across civilizations, trace cause-and-effect timelines, and inspect verified primary sources.
+        </p>
+      </div>
+
+      <!-- Command Search & Topic Categories -->
+      <div class="search-hub">
+        <div class="search-bar">
+          <svg class="icon-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input
+            type="text"
+            placeholder="Search events, rulers, civilisations, cities, or years (e.g., 1453, Mohács, Suleiman I, Topkapı)..."
+            aria-label="Search historical knowledge base"
+          />
+          <kbd class="kbd-hint">/</kbd>
+          <button type="button" class="btn-primary">Search</button>
+        </div>
+
+        <div class="category-strip" role="group" aria-label="Historical Categories">
+          <button type="button" class="cat-pill active">All Topics</button>
+          <button type="button" class="cat-pill">⚔️ Battles &amp; Events</button>
+          <button type="button" class="cat-pill">👑 Rulers &amp; Figures</button>
+          <button type="button" class="cat-pill">🌐 Civilisations</button>
+          <button type="button" class="cat-pill">🏛️ Cities &amp; Places</button>
+          <button type="button" class="cat-pill">📜 Laws &amp; Culture</button>
+        </div>
+      </div>
+
+      <!-- Featured Historical Discovery Spotlight -->
+      <article class="spotlight-card">
+        <div class="spotlight-visual">
+          <div class="visual-art-backdrop">
+            <div class="art-grid-overlay"></div>
+            <div class="art-emblem-ring">
+              <span class="art-year">1526</span>
+              <span class="art-coords">45°56′N 18°41′E · Pannonian Plain</span>
+            </div>
+          </div>
+          <div class="visual-caption">
+            <span class="verified-badge">✓ Peer-Reviewed &amp; Primary-Source Grounded</span>
+            <span class="era-tag">Classical Ottoman Era</span>
+          </div>
+        </div>
+
+        <div class="spotlight-body">
+          <div class="meta-badges">
+            <span class="badge-amber">⚔️ Featured Turning Point</span>
+            <span class="badge-teal">29 August 1526 · 932 AH</span>
+            <span class="badge-slate">Kingdom of Hungary</span>
+          </div>
+
+          <h2 class="spotlight-title">Battle of Mohács: How Two Hours Reshaped Central Europe</h2>
+
+          <p class="spotlight-description">
+            On the marshy plain of Mohács, Sultan Suleiman I’s coordinated field artillery and chained wagon-fort (<em>tabur</em>) tactics shattered the medieval Hungarian army in under two hours—ending the Jagiellonian frontier and triggering a 150-year geopolitical rivalry across Central Europe.
+          </p>
+
+          <div class="tldr-callout">
+            <span class="tldr-label">KEY CONTEXT</span>
+            <p>Capture of Belgrade (1521) opened the Danube corridor → King Louis II fell in battle → Hungary partitioned into three spheres.</p>
+          </div>
+
+          <div class="spotlight-footer">
+            <div class="quick-tags">
+              <span class="mini-tag">👑 Suleiman I</span>
+              <span class="mini-tag">📍 Mohács &amp; Buda</span>
+              <span class="mini-tag">🌐 Ottoman–Habsburg Rivalry</span>
+            </div>
+            <div class="spotlight-actions">
+              <a href="#connections" class="btn-outline-teal">View Connection Map →</a>
+              <label for="hifi-drawer-toggle" class="btn-soft-purple" role="button" tabindex="0">
+                ✦ Discuss with Hifi AI
+              </label>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Curated Historical Stories Grid -->
+      <div class="subsection-header">
+        <div>
+          <h3 class="subsection-title">Featured Historical Entries</h3>
+          <p class="subsection-desc">Curated foundational articles with linked dates, geographies, and archival citations</p>
+        </div>
+        <span class="entry-counter">Showing 4 of 12 curated entries</span>
+      </div>
+
+      <div class="cards-grid">
+        <article class="history-card">
+          <div class="card-banner banner-indigo">
+            <span class="card-date">29 May 1453</span>
+            <span class="card-category">⚔️ Battles &amp; Events</span>
+          </div>
+          <div class="card-content">
+            <h4>The 53-Day Siege of Constantinople</h4>
+            <p>How Mehmed II combined massive bronze siege artillery with an overland naval portage across Galata to breach the Theodosian Walls.</p>
+            <div class="card-meta-row">
+              <span>📍 Bosporus · Byzantine Empire</span>
+              <a href="#connections" class="card-action">Explore →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="history-card">
+          <div class="card-banner banner-amber">
+            <span class="card-date">1512 – 1520</span>
+            <span class="card-category">👑 Rulers &amp; Figures</span>
+          </div>
+          <div class="card-content">
+            <h4>Sultan Selim I: Eight Years That Doubled an Empire</h4>
+            <p>From Chaldiran to Cairo, trace the rapid eastern campaigns that unified Anatolia, the Levant, Egypt, and the Hijaz under one administration.</p>
+            <div class="card-meta-row">
+              <span>🌐 Ottoman &amp; Mamluk Realms</span>
+              <a href="#connections" class="card-action">Explore →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="history-card">
+          <div class="card-banner banner-teal">
+            <span class="card-date">1520 – 1566</span>
+            <span class="card-category">📜 Laws &amp; Culture</span>
+          </div>
+          <div class="card-content">
+            <h4>Kanuni: Harmonizing the Ottoman Legal Code</h4>
+            <p>Why Suleiman was revered domestically as <em>Kanuni</em> (The Lawgiver)—codifying agrarian taxation, criminal justice, and provincial governance.</p>
+            <div class="card-meta-row">
+              <span>🏛️ Divan-ı Hümayun</span>
+              <a href="#connections" class="card-action">Explore →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="history-card">
+          <div class="card-banner banner-violet">
+            <span class="card-date">Est. 1460</span>
+            <span class="card-category">🏛️ Cities &amp; Places</span>
+          </div>
+          <div class="card-content">
+            <h4>Topkapı Palace &amp; the Enderun Academy</h4>
+            <p>Step inside the four courtyards where imperial council diplomacy, meritocratic palace education, and miniature ateliers converged.</p>
+            <div class="card-meta-row">
+              <span>📍 Istanbul · Sarayburnu</span>
+              <a href="#connections" class="card-action">Explore →</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 2: TIMELINE (Chronological Era Explorer)
+         ========================================================= -->
+    <section id="timeline" class="section-block timeline-section">
+      <div class="section-header">
+        <div>
+          <span class="section-kicker teal">CHRONOLOGICAL PROGRESSION</span>
+          <h2 class="section-title">Interactive Historical Timeline</h2>
+          <p class="section-subtitle">Follow key turning points sequentially across reigns and centuries</p>
+        </div>
+
+        <div class="era-selector" role="group" aria-label="Historical Eras">
+          <button type="button" class="era-btn">Rise (1299–1453)</button>
+          <button type="button" class="era-btn active">Classical Age (1453–1566)</button>
+          <button type="button" class="era-btn">Transformation (1566–1700)</button>
+        </div>
+      </div>
+
+      <div class="timeline-board">
+        <div class="timeline-line" aria-hidden="true"></div>
+
+        <div class="timeline-events">
+          <article class="timeline-item">
+            <div class="timeline-marker"></div>
+            <span class="tl-year">1453</span>
+            <h4>Fall of Constantinople</h4>
+            <p>Mehmed II transforms a frontier principality into a transcontinental Mediterranean empire.</p>
+            <span class="tl-era-chip">Mehmed II</span>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-marker"></div>
+            <span class="tl-year">1514</span>
+            <h4>Battle of Chaldiran</h4>
+            <p>Decisive eastern clash establishing the geopolitical frontier between Ottoman and Safavid realms.</p>
+            <span class="tl-era-chip">Selim I</span>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-marker"></div>
+            <span class="tl-year">1517</span>
+            <h4>Integration of Cairo &amp; Hejaz</h4>
+            <p>Red Sea spice routes and custodianship of Mecca and Medina enter imperial administration.</p>
+            <span class="tl-era-chip">Selim I</span>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-marker"></div>
+            <span class="tl-year">1521</span>
+            <h4>Capture of Belgrade</h4>
+            <p>Secures the strategic Sava–Danube confluence, unlocking Central Europe’s river highway.</p>
+            <span class="tl-era-chip">Suleiman I</span>
+          </article>
+
+          <article class="timeline-item active">
+            <div class="timeline-marker"></div>
+            <span class="tl-year">1526</span>
+            <h4>Battle of Mohács</h4>
+            <p>Collapse of medieval Hungarian monarchy and emergence of the Danube frontier.</p>
+            <span class="tl-era-chip">Suleiman I · Active</span>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-marker"></div>
+            <span class="tl-year">1557</span>
+            <h4>Süleymaniye Complex</h4>
+            <p>Chief architect Mimar Sinan completes Istanbul’s monumental mosque, madrasa, and hospital complex.</p>
+            <span class="tl-era-chip">Golden Architecture</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 3: CONNECTIONS (Visual Relationship Explorer)
+         ========================================================= -->
+    <section id="connections" class="section-block connections-section">
+      <div class="section-header">
+        <div>
+          <span class="section-kicker purple">KNOWLEDGE GRAPH</span>
+          <h2 class="section-title">Historical Connections &amp; Context Web</h2>
+          <p class="section-subtitle">See how a single event links rulers, geographies, civilizations, and long-term outcomes</p>
+        </div>
+      </div>
+
+      <div class="connection-canvas">
+        <!-- Left Branch: People & Civilisations -->
+        <div class="branch-column">
+          <div class="node-card node-amber">
+            <span class="node-type">👑 Rulers &amp; Commanders</span>
+            <h4>Suleiman I &amp; Pargalı Ibrahim Pasha</h4>
+            <p>Led the Rumelian and Anatolian corps alongside Master Gunner Corps (Topçu Ocağı).</p>
+            <span class="node-relation">Opposed → King Louis II of Hungary</span>
+          </div>
+
+          <div class="node-card node-purple">
+            <span class="node-type">🌐 Civilisations Involved</span>
+            <h4>Ottoman Empire &amp; Kingdom of Hungary</h4>
+            <p>Triggered direct diplomatic and military contact with the Habsburg Monarchy and Safavid Iran.</p>
+            <span class="node-relation">Reshaped → Central European Balance</span>
+          </div>
+        </div>
+
+        <!-- Center Hub Node -->
+        <div class="hub-column">
+          <div class="connector-arm left" aria-hidden="true"></div>
+          <div class="central-hub-node">
+            <span class="hub-badge">CENTRAL EVENT · 1526</span>
+            <h3>Battle of Mohács</h3>
+            <p>29 August 1526 · Southern Hungary</p>
+            <div class="hub-metrics">
+              <span><strong>4</strong> People</span>
+              <span><strong>3</strong> Cities</span>
+              <span><strong>3</strong> Sources</span>
+            </div>
+          </div>
+          <div class="connector-arm right" aria-hidden="true"></div>
+        </div>
+
+        <!-- Right Branch: Places & Developments -->
+        <div class="branch-column">
+          <div class="node-card node-teal">
+            <span class="node-type">🏛️ Strategic Geography</span>
+            <h4>Belgrade (1521) → Mohács → Buda</h4>
+            <p>Danube river logistics enabled heavy artillery transport straight into the Hungarian plain.</p>
+            <span class="node-relation">Enabled by → 1521 Danube Campaign</span>
+          </div>
+
+          <div class="node-card node-indigo">
+            <span class="node-type">📜 Long-Term Development</span>
+            <h4>Tripartite Partition of Hungary (1541)</h4>
+            <p>Divided the region into Royal Habsburg Hungary, Ottoman Buda Eyalet, and Eastern Principality.</p>
+            <span class="node-relation">Led to → 1529 Siege of Vienna</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 4: SOURCES (Authenticity & Archival References)
+         ========================================================= -->
+    <section id="sources" class="section-block sources-section">
+      <div class="section-header">
+        <div>
+          <span class="section-kicker amber">VERIFIED AUTHENTICITY</span>
+          <h2 class="section-title">Primary Sources &amp; Scholarly References</h2>
+          <p class="section-subtitle">Every article and Hifi AI response is anchored to documented historical records</p>
+        </div>
+      </div>
+
+      <div class="sources-grid">
+        <article class="source-card">
+          <div class="source-top">
+            <span class="source-type primary">Primary Chronicle</span>
+            <span class="source-code">REF-1558-ARIF</span>
+          </div>
+          <h4>Süleymanname (Book of Suleiman)</h4>
+          <p class="source-author">Fethullah Arifi Çelebi · Topkapı Palace Museum Library (H. 1517)</p>
+          <p class="source-note">Contemporary imperial court chronicle detailing the 1521 Belgrade and 1526 Mohács campaigns with illustrated miniature folios.</p>
+          <div class="source-footer">
+            <span class="authenticity-tag">✓ Grounded in Corpus</span>
+            <span class="date-tag">1558 CE</span>
+          </div>
+        </article>
+
+        <article class="source-card">
+          <div class="source-top">
+            <span class="source-type secondary">Academic Encyclopedia</span>
+            <span class="source-code">REF-TDV-MOH</span>
+          </div>
+          <h4>TDV İslâm Ansiklopedisi — "Mohaç Meydan Muharebesi"</h4>
+          <p class="source-author">Feridun Emecen · İSAM (Center for Islamic Studies)</p>
+          <p class="source-note">Peer-reviewed historiographical synthesis cross-referencing Ottoman campaign diaries (<em>Ruzname</em>) and Hungarian diplomatic letters.</p>
+          <div class="source-footer">
+            <span class="authenticity-tag">✓ Grounded in Corpus</span>
+            <span class="date-tag">Peer-Reviewed</span>
+          </div>
+        </article>
+
+        <article class="source-card">
+          <div class="source-top">
+            <span class="source-type secondary">Historiography</span>
+            <span class="source-code">REF-INAL-1973</span>
+          </div>
+          <h4>The Ottoman Empire: The Classical Age 1300–1600</h4>
+          <p class="source-author">Halil İnalcık · Institutional &amp; Economic History</p>
+          <p class="source-note">Foundational structural analysis of imperial law codes (<em>Kanunname</em>), provincial timar land tenure, and Mediterranean trade.</p>
+          <div class="source-footer">
+            <span class="authenticity-tag">✓ Grounded in Corpus</span>
+            <span class="date-tag">1973 / Reprint</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p><strong>History For Everyone</strong> — Structured Historical Knowledge &amp; Source-Grounded Exploration Platform</p>
+      <p class="footer-note">Powered by curated historical corpora &amp; Hifi AI context retrieval.</p>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       HIFI AI FLOATING SIDE PANEL + FLUID FULL-SCREEN OVERLAY
+       ========================================================= -->
+  <label for="hifi-drawer-toggle" class="hifi-backdrop" aria-label="Close Hifi AI Panel"></label>
+
+  <aside class="hifi-panel" aria-label="Hifi AI Historical Assistant" role="dialog" aria-modal="true">
+    <!-- Hifi AI Header Bar -->
+    <div class="hifi-header">
+      <div class="hifi-identity">
+        <div class="hifi-avatar" aria-hidden="true">✦</div>
+        <div>
+          <div class="hifi-title-row">
+            <h2>Hifi AI</h2>
+            <span class="hifi-badge">Source-Grounded</span>
+          </div>
+          <p class="hifi-subtitle">Historical Context &amp; Citation Assistant</p>
+        </div>
+      </div>
+
+      <div class="hifi-controls">
+        <!-- Expand / Exit Full-Screen Toggle Button -->
+        <label for="hifi-fullscreen-toggle" class="icon-btn btn-expand" title="Toggle Full-Screen Mode" role="button" tabindex="0">
+          <svg class="icon-enter-fs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="15 3 21 3 21 9"></polyline>
+            <polyline points="9 21 3 21 3 15"></polyline>
+            <line x1="21" y1="3" x2="14" y2="10"></line>
+            <line x1="3" y1="21" x2="10" y2="14"></line>
+          </svg>
+          <svg class="icon-exit-fs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="4 14 10 14 10 20"></polyline>
+            <polyline points="20 10 14 10 14 4"></polyline>
+            <line x1="14" y1="10" x2="21" y2="3"></line>
+            <line x1="3" y1="21" x2="10" y2="14"></line>
+          </svg>
+          <span class="fs-label-enter">Full Screen</span>
+          <span class="fs-label-exit">Exit Full Screen</span>
+        </label>
+
+        <!-- Close Drawer Button -->
+        <label for="hifi-drawer-toggle" class="icon-btn btn-close" title="Close Hifi AI" role="button" tabindex="0" aria-label="Close Hifi AI">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </label>
+      </div>
+    </div>
+
+    <!-- Active Corpus Context Ribbon -->
+    <div class="hifi-context-strip">
+      <span class="ctx-dot"></span>
+      <span>Scope: <strong>Ottoman Classical Age (1453–1566)</strong></span>
+      <span class="ctx-tag">Citations Active</span>
+    </div>
+
+    <!-- Conversation Area -->
+    <div class="hifi-messages">
+      <div class="hifi-chat-container">
+        <div class="chat-msg ai-msg">
+          <span class="msg-sender">Hifi AI</span>
+          <p>
+            Welcome to <strong>History For Everyone</strong>. Ask any question about events, rulers, timelines, or connections—every answer is grounded directly in our verified historical sources.
+          </p>
+        </div>
+
+        <div class="chat-msg user-msg">
+          <span class="msg-sender">You</span>
+          <p>Why was capturing Belgrade in 1521 so important before the Battle of Mohács in 1526?</p>
+        </div>
+
+        <div class="chat-msg ai-msg">
+          <span class="msg-sender">Hifi AI · Contextual Analysis</span>
+          <p>
+            Belgrade sat at the strategic confluence of the <strong>Sava and Danube rivers</strong>, acting as Hungary’s primary southern fortress. Capturing it in <strong>August 1521</strong> opened an unobstructed riverine supply route for heavy Ottoman artillery and provisions into the Pannonian Plain.
+          </p>
+          <p>
+            Without Belgrade anchoring the border, King Louis II lacked a fortified defensive line to slow Sultan Suleiman I’s advance during the <strong>1526 Mohács campaign</strong>.
+          </p>
+
+          <div class="msg-citations">
+            <span class="cite-heading">Referenced Sources:</span>
+            <a href="#sources" class="cite-pill">1. Süleymanname (1558) [REF-1558-ARIF]</a>
+            <a href="#sources" class="cite-pill">2. TDV İslâm Ansiklopedisi [REF-TDV-MOH]</a>
+          </div>
+        </div>
+
+        <!-- Suggested Starter Prompts -->
+        <div class="suggested-prompts">
+          <span class="prompts-title">Suggested questions to explore</span>
+          <div class="prompts-list">
+            <button type="button" class="prompt-chip">How did Ottoman tabur wagon tactics decide Mohács?</button>
+            <button type="button" class="prompt-chip">Compare Mehmed II and Suleiman I’s administrative reforms</button>
+            <button type="button" class="prompt-chip">What happened to Buda right after 1526?</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Message Input Footer -->
+    <form class="hifi-input-area" onsubmit="return false;">
+      <div class="hifi-input-box">
+        <input
+          type="text"
+          placeholder="Ask Hifi AI about any event, date, person, or source..."
+          aria-label="Ask Hifi AI a historical question"
+        />
+        <button type="submit" class="btn-send" aria-label="Send message">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <line x1="22" y1="2" x2="11" y2="13"></line>
+            <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+          </svg>
+        </button>
+      </div>
+    </form>
+  </aside>
+
+  <!-- Floating Quick-Launch Pill (Bottom-Right Corner) -->
+  <label for="hifi-drawer-toggle" class="floating-hifi-fab" role="button" tabindex="0">
+    <span class="fab-spark" aria-hidden="true">✦</span>
+    <span>Ask Hifi AI</span>
+  </label>
+</body>
+</html>
